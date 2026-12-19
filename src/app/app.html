@@ -1,0 +1,14 @@
+<main>
+  <header><span class="logo" aria-hidden="true">✳</span> Starter <small>{{ platform }}</small></header>
+  <section>
+    <p>ANGULAR + CAPACITOR</p>
+    <h1>Hello, world.</h1>
+    <div>Try the counter to check that your app responds.</div>
+    <article>
+      <output aria-live="polite">{{ count() }}</output>
+      <button (click)="increment()">Add one <b>+</b></button>
+      <button class="reset" (click)="count.set(0)">Reset</button>
+    </article>
+  </section>
+</main>
+<router-outlet />
